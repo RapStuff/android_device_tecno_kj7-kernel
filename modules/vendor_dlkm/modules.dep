@@ -1,90 +1,90 @@
-/vendor/lib/modules/mtk-vcodec-dec.ko: /vendor/lib/modules/cpudvfs.ko /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/tmem_ffa.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko /vendor/lib/modules/mtk-vcodec-common.ko
-/vendor/lib/modules/cam_qos.ko:
-/vendor/lib/modules/mtk-sp-spk-amp.ko: /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko
-/vendor/lib/modules/mtk_battery_oc_throttling.ko:
-/vendor/lib/modules/camera_isp.ko: /vendor/lib/modules/archcounter_timesync.ko /vendor/lib/modules/cam_qos.ko
-/vendor/lib/modules/mainaf.ko:
-/vendor/lib/modules/charger_cooling.ko:
-/vendor/lib/modules/gt9916_common.ko:
-/vendor/lib/modules/mtk_pep20.ko:
-/vendor/lib/modules/mtk_bp_thl.ko:
-/vendor/lib/modules/vip_engine.ko: /vendor/lib/modules/task_turbo.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/ccidvfs.ko /vendor/lib/modules/cpufreq_sugov_ext.ko
-/vendor/lib/modules/cpufreq_sugov_ext.ko:
-/vendor/lib/modules/flashlights-ocp81375.ko: /vendor/lib/modules/flashlight.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_bp_thl.ko
-/vendor/lib/modules/focaltech_ft3683g.ko:
-/vendor/lib/modules/mtk_cm_ipi_legacy_v1.ko:
-/vendor/lib/modules/cpudvfs.ko:
-/vendor/lib/modules/mtk-vow.ko: /vendor/lib/modules/scp.ko
-/vendor/lib/modules/sensorhub.ko: /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko
-/vendor/lib/modules/snd-soc-fs1599.ko: /vendor/lib/modules/mtk-sp-spk-amp.ko /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko
-/vendor/lib/modules/mt6789-mt6366.ko: /vendor/lib/modules/snd-soc-mt6366.ko /vendor/lib/modules/mt6358-accdet.ko /vendor/lib/modules/snd-soc-mt6789-afe.ko /vendor/lib/modules/snd-soc-mtk-scp-ultra.ko /vendor/lib/modules/snd-soc-mtk-common.ko /vendor/lib/modules/mtk-scp-ultra.ko /vendor/lib/modules/snd-soc-fs1599.ko /vendor/lib/modules/mtk-sp-spk-amp.ko /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko /vendor/lib/modules/scp.ko
-/vendor/lib/modules/gps_pwr.ko:
-/vendor/lib/modules/mtk-vcu.ko: /vendor/lib/modules/cmdq-sec-drv.ko /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/tmem_ffa.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko /vendor/lib/modules/mtk-vcodec-common.ko
-/vendor/lib/modules/mtk_perf_ioctl.ko:
-/vendor/lib/modules/subaf.ko:
-/vendor/lib/modules/tmem_ffa.ko: /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/mtk-vcodec-enc.ko: /vendor/lib/modules/vip_engine.ko /vendor/lib/modules/task_turbo.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/ccidvfs.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/cpudvfs.ko /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/tmem_ffa.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko /vendor/lib/modules/mtk-vcodec-common.ko
-/vendor/lib/modules/camera_dip_isp6s.ko:
-/vendor/lib/modules/vdec-fmt.ko:
-/vendor/lib/modules/gz_virtio_mod.ko: /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/mtk_sec_heap.ko: /vendor/lib/modules/tmem_ffa.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/mtk-scp-audiocommon.ko: /vendor/lib/modules/adsp.ko /vendor/lib/modules/scp.ko
-/vendor/lib/modules/powerhal_cpu_ctrl.ko: /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/ccidvfs.ko /vendor/lib/modules/cpufreq_sugov_ext.ko
-/vendor/lib/modules/gz_main_mod.ko: /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/tmem_ffa.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/ccci_fsm_scp.ko: /vendor/lib/modules/scp.ko
-/vendor/lib/modules/mtk_pep.ko:
-/vendor/lib/modules/snd-soc-audiodsp-common.ko: /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko
-/vendor/lib/modules/fmradio_drv_mt6631_6635.ko:
-/vendor/lib/modules/camera_eeprom.ko: /vendor/lib/modules/imgsensor_isp6s.ko
-/vendor/lib/modules/st21nfc.ko:
-/vendor/lib/modules/mt6358-accdet.ko:
-/vendor/lib/modules/scp.ko:
-/vendor/lib/modules/scheduler.ko: /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/ccidvfs.ko /vendor/lib/modules/cpufreq_sugov_ext.ko
-/vendor/lib/modules/tran_fp_v2.ko: /vendor/lib/modules/rs4_tee_sched.ko
-/vendor/lib/modules/gz_ipc_mod.ko: /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/gz_irq_mod.ko: /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/archcounter_timesync.ko:
-/vendor/lib/modules/gz_trusty_mod.ko:
-/vendor/lib/modules/adsp.ko:
-/vendor/lib/modules/mtk-btcvsd.ko:
-/vendor/lib/modules/snd-soc-mt6366.ko: /vendor/lib/modules/mt6358-accdet.ko
-/vendor/lib/modules/zsmalloc.ko:
-/vendor/lib/modules/cmdq-sec-drv.ko: /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/mtk-scp-vow.ko: /vendor/lib/modules/mtk-vow.ko /vendor/lib/modules/scp.ko
-/vendor/lib/modules/sc8548_charger.ko:
-/vendor/lib/modules/mtk_pep40.ko:
-/vendor/lib/modules/rs4_tee_sched.ko:
-/vendor/lib/modules/main3af.ko:
-/vendor/lib/modules/flashlight.ko: /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_bp_thl.ko
-/vendor/lib/modules/mtk-vcodec-common.ko:
-/vendor/lib/modules/backlight_cooling.ko:
-/vendor/lib/modules/mtk_fpsgo_v3.ko: /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_cm_mgr_legacy_v1.ko /vendor/lib/modules/mtk_cm_ipi_legacy_v1.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/ccidvfs.ko /vendor/lib/modules/cpufreq_sugov_ext.ko
-/vendor/lib/modules/wlan_drv_gen4m_6789.ko: /vendor/lib/modules/wmt_chrdev_wifi.ko
-/vendor/lib/modules/snd-soc-mtk-common.ko: /vendor/lib/modules/mtk-scp-ultra.ko /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko
-/vendor/lib/modules/bt_drv_connac1x.ko:
-/vendor/lib/modules/camera_rsc_isp6s.ko:
-/vendor/lib/modules/wifi_cooling.ko:
-/vendor/lib/modules/mtk-scp-ultra.ko:
-/vendor/lib/modules/main2af.ko:
-/vendor/lib/modules/audio_ipi.ko: /vendor/lib/modules/adsp.ko
-/vendor/lib/modules/camera_mem.ko: /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/tmem_ffa.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/mtk_ioctl_powerhal.ko:
-/vendor/lib/modules/camera_fdvt_isp51.ko: /vendor/lib/modules/cmdq-sec-drv.ko /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/tmem_ffa.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/gps_drv_stp.ko:
-/vendor/lib/modules/mtk_cm_mgr_legacy_v1.ko: /vendor/lib/modules/mtk_cm_ipi_legacy_v1.ko
-/vendor/lib/modules/mdp_drv_mt6789.ko: /vendor/lib/modules/cmdq-sec-drv.ko /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/tmem_ffa.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/task_turbo.ko: /vendor/lib/modules/scheduler.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/ccidvfs.ko /vendor/lib/modules/cpufreq_sugov_ext.ko
-/vendor/lib/modules/hf_manager.ko:
-/vendor/lib/modules/mtk_pep50.ko:
-/vendor/lib/modules/ccidvfs.ko: /vendor/lib/modules/cpufreq_sugov_ext.ko
-/vendor/lib/modules/wmt_chrdev_wifi.ko:
-/vendor/lib/modules/snd-soc-mt6789-afe.ko: /vendor/lib/modules/snd-soc-mtk-scp-ultra.ko /vendor/lib/modules/snd-soc-mtk-common.ko /vendor/lib/modules/mtk-scp-ultra.ko /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko /vendor/lib/modules/scp.ko
-/vendor/lib/modules/snd-soc-mtk-scp-ultra.ko: /vendor/lib/modules/mtk-scp-ultra.ko /vendor/lib/modules/scp.ko
-/vendor/lib/modules/rs4_rfc_ta.ko: /vendor/lib/modules/sc8548_charger.ko
-/vendor/lib/modules/gz_tz_system.ko: /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/mtk_jpeg.ko:
-/vendor/lib/modules/gz_log_mod.ko: /vendor/lib/modules/gz_trusty_mod.ko
-/vendor/lib/modules/zram.ko: /vendor/lib/modules/zsmalloc.ko
-/vendor/lib/modules/imgsensor_isp6s.ko:
-/vendor/lib/modules/sub2af.ko:
-/vendor/lib/modules/iommu_gz.ko: /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
+mtk-vcodec-dec.ko: cpudvfs.ko mtk_sec_heap.ko tmem_ffa.ko iommu_gz.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko mtk-vcodec-common.ko
+cam_qos.ko:
+mtk-sp-spk-amp.ko: snd-soc-audiodsp-common.ko audio_ipi.ko adsp.ko
+mtk_battery_oc_throttling.ko:
+flashlights-aw36515.ko: flashlight.ko mtk_battery_oc_throttling.ko mtk_bp_thl.ko
+camera_isp.ko: archcounter_timesync.ko cam_qos.ko
+mainaf.ko:
+charger_cooling.ko:
+gt9916_common.ko:
+mtk_pep20.ko:
+mtk_bp_thl.ko:
+vip_engine.ko: task_turbo.ko scheduler.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko ccidvfs.ko cpufreq_sugov_ext.ko
+cpufreq_sugov_ext.ko:
+focaltech_ft3683g.ko:
+mtk_cm_ipi_legacy_v1.ko:
+cpudvfs.ko:
+mtk-vow.ko: scp.ko
+sensorhub.ko: hf_manager.ko scp.ko
+snd-soc-fs1599.ko: mtk-sp-spk-amp.ko snd-soc-audiodsp-common.ko audio_ipi.ko adsp.ko
+mt6789-mt6366.ko: snd-soc-mt6366.ko mt6358-accdet.ko snd-soc-mt6789-afe.ko snd-soc-mtk-scp-ultra.ko snd-soc-mtk-common.ko mtk-scp-ultra.ko snd-soc-fs1599.ko mtk-sp-spk-amp.ko snd-soc-audiodsp-common.ko audio_ipi.ko adsp.ko scp.ko
+gps_pwr.ko:
+mtk-vcu.ko: cmdq-sec-drv.ko mtk_sec_heap.ko tmem_ffa.ko iommu_gz.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko mtk-vcodec-common.ko
+mtk_perf_ioctl.ko:
+subaf.ko:
+tmem_ffa.ko: iommu_gz.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+mtk-vcodec-enc.ko: vip_engine.ko task_turbo.ko scheduler.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko ccidvfs.ko cpufreq_sugov_ext.ko cpudvfs.ko mtk_sec_heap.ko tmem_ffa.ko iommu_gz.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko mtk-vcodec-common.ko
+camera_dip_isp6s.ko:
+vdec-fmt.ko:
+gz_virtio_mod.ko: gz_trusty_mod.ko
+mtk_sec_heap.ko: tmem_ffa.ko iommu_gz.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+mtk-scp-audiocommon.ko: adsp.ko scp.ko
+powerhal_cpu_ctrl.ko: mtk_ioctl_powerhal.ko ccidvfs.ko cpufreq_sugov_ext.ko
+gz_main_mod.ko: mtk_sec_heap.ko tmem_ffa.ko iommu_gz.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+ccci_fsm_scp.ko: scp.ko
+mtk_pep.ko:
+snd-soc-audiodsp-common.ko: audio_ipi.ko adsp.ko
+fmradio_drv_mt6631_6635.ko:
+camera_eeprom.ko: imgsensor_isp6s.ko
+st21nfc.ko:
+mt6358-accdet.ko:
+scp.ko:
+scheduler.ko: powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko ccidvfs.ko cpufreq_sugov_ext.ko
+tran_fp_v2.ko: rs4_tee_sched.ko
+gz_ipc_mod.ko: gz_trusty_mod.ko
+gz_irq_mod.ko: gz_trusty_mod.ko
+archcounter_timesync.ko:
+gz_trusty_mod.ko:
+adsp.ko:
+mtk-btcvsd.ko:
+snd-soc-mt6366.ko: mt6358-accdet.ko
+zsmalloc.ko:
+cmdq-sec-drv.ko: gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+mtk-scp-vow.ko: mtk-vow.ko scp.ko
+sc8548_charger.ko:
+mtk_pep40.ko:
+rs4_tee_sched.ko:
+main3af.ko:
+flashlight.ko: mtk_battery_oc_throttling.ko mtk_bp_thl.ko
+mtk-vcodec-common.ko:
+backlight_cooling.ko:
+mtk_fpsgo_v3.ko: mtk_perf_ioctl.ko mtk_cm_mgr_legacy_v1.ko mtk_cm_ipi_legacy_v1.ko scheduler.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko ccidvfs.ko cpufreq_sugov_ext.ko
+wlan_drv_gen4m_6789.ko: wmt_chrdev_wifi.ko
+snd-soc-mtk-common.ko: mtk-scp-ultra.ko snd-soc-audiodsp-common.ko audio_ipi.ko adsp.ko
+bt_drv_connac1x.ko:
+camera_rsc_isp6s.ko:
+wifi_cooling.ko:
+mtk-scp-ultra.ko:
+main2af.ko:
+audio_ipi.ko: adsp.ko
+camera_mem.ko: mtk_sec_heap.ko tmem_ffa.ko iommu_gz.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+mtk_ioctl_powerhal.ko:
+camera_fdvt_isp51.ko: cmdq-sec-drv.ko mtk_sec_heap.ko tmem_ffa.ko iommu_gz.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+gps_drv_stp.ko:
+mtk_cm_mgr_legacy_v1.ko: mtk_cm_ipi_legacy_v1.ko
+mdp_drv_mt6789.ko: cmdq-sec-drv.ko mtk_sec_heap.ko tmem_ffa.ko iommu_gz.ko gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko
+task_turbo.ko: scheduler.ko powerhal_cpu_ctrl.ko mtk_ioctl_powerhal.ko ccidvfs.ko cpufreq_sugov_ext.ko
+hf_manager.ko:
+mtk_pep50.ko:
+ccidvfs.ko: cpufreq_sugov_ext.ko
+wmt_chrdev_wifi.ko:
+snd-soc-mt6789-afe.ko: snd-soc-mtk-scp-ultra.ko snd-soc-mtk-common.ko mtk-scp-ultra.ko snd-soc-audiodsp-common.ko audio_ipi.ko adsp.ko scp.ko
+snd-soc-mtk-scp-ultra.ko: mtk-scp-ultra.ko scp.ko
+rs4_rfc_ta.ko: sc8548_charger.ko
+gz_tz_system.ko: gz_ipc_mod.ko gz_trusty_mod.ko
+mtk_jpeg.ko:
+gz_log_mod.ko: gz_trusty_mod.ko
+zram.ko: zsmalloc.ko
+imgsensor_isp6s.ko:
+sub2af.ko:
+iommu_gz.ko: gz_tz_system.ko gz_ipc_mod.ko gz_trusty_mod.ko

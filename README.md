@@ -41,5 +41,5 @@ original OEM hardware reference dump and is not used by `BoardConfig.mk`.
 
 The five KJ7 board modules (`nt37703a_fhdp_dsi_vdo_dsc_tm_tm_120hz_kj7.ko`,
 `rm69220_fhdp_dsi_vdo_dsc_csot_csot_120hz_kj7.ko`, `gt9916_common.ko`,
-`focaltech_ft3683g.ko`, and `st21nfc.ko`) are built from `RapStuff/device_tecno_kj7-kernel-modules-6.12`
+`focaltech_ft3683g.ko`, `st21nfc.ko`, and `flashlights-aw36515.ko`) are built from `RapStuff/device_tecno_kj7-kernel-modules-6.12`
 (`lineage-24.0-6.12`).

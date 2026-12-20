@@ -30,6 +30,13 @@ alias of:N*T*Cmediatek,mt6379-battery-oc-throttling-2 mtk_battery_oc_throttling
 alias of:N*T*Cmediatek,mt6379-battery-oc-throttling-2C* mtk_battery_oc_throttling
 alias of:N*T*Cmediatek,mt6720-battery-oc-throttling mtk_battery_oc_throttling
 alias of:N*T*Cmediatek,mt6720-battery-oc-throttlingC* mtk_battery_oc_throttling
+alias of:N*T*Cmediatek,strobe_main flashlights_aw36515
+alias of:N*T*Cmediatek,strobe_mainC* flashlights_aw36515
+alias of:N*T*Cawinic,aw36515 flashlights_aw36515
+alias of:N*T*Cawinic,aw36515C* flashlights_aw36515
+alias of:N*T*Cmediatek,flashlights_aw36515 flashlights_aw36515
+alias of:N*T*Cmediatek,flashlights_aw36515C* flashlights_aw36515
+alias i2c:aw36515 flashlights_aw36515
 alias of:N*T*Cmediatek,mt6360-charger-cooler charger_cooling
 alias of:N*T*Cmediatek,mt6360-charger-coolerC* charger_cooling
 alias of:N*T*Cmediatek,mt6375-charger-cooler charger_cooling
@@ -72,11 +79,6 @@ alias of:N*T*Cmediatek,charger,pe2 mtk_pep20
 alias of:N*T*Cmediatek,charger,pe2C* mtk_pep20
 alias of:N*T*Cmediatek,mtk-bp-thl mtk_bp_thl
 alias of:N*T*Cmediatek,mtk-bp-thlC* mtk_bp_thl
-alias of:N*T*Cmediatek,strobe_main flashlights_ocp81375
-alias of:N*T*Cmediatek,strobe_mainC* flashlights_ocp81375
-alias of:N*T*Cmediatek,flashlights_ocp81375 flashlights_ocp81375
-alias of:N*T*Cmediatek,flashlights_ocp81375C* flashlights_ocp81375
-alias i2c:flashlights-ocp81375 flashlights_ocp81375
 alias of:N*T*Cfocaltech,fts focaltech_ft3683g
 alias of:N*T*Cfocaltech,ftsC* focaltech_ft3683g
 alias of:N*T*Cfocaltech,ft3683g focaltech_ft3683g
