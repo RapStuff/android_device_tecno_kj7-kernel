@@ -7,11 +7,13 @@ KJ7_SRCMOD_KO_NAMES := \
 	nt37703a_fhdp_dsi_vdo_dsc_tm_tm_120hz_kj7.ko \
 	rm69220_fhdp_dsi_vdo_dsc_csot_csot_120hz_kj7.ko \
 	st21nfc.ko \
-	gt9916_common.ko
+	gt9916_common.ko \
+	focaltech_ft3683g.ko
 
 KJ7_LATE_SRCMOD_NAMES := \
 	st21nfc.ko \
-	gt9916_common.ko
+	gt9916_common.ko \
+	focaltech_ft3683g.ko
 
 ifeq ($(KJ7_BUILD_EXT_MODULES_FROM_SOURCE),true)
 KJ7_SRCMOD_OUT := $(PRODUCT_OUT)/obj/KJ7_EXT_MODULES
