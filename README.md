@@ -1,8 +1,10 @@
-# TECNO KJ7 kernel prebuilts
+# TECNO KJ7 kernel prebuilts (`lineage-24.0-6.12`)
 
-Kernel build inputs for TECNO Spark 20 Pro+ (KJ7 / MT6789).
+Linux `6.12.121-RoryKernel-8bea6a5e` (`android16-6.12` LTS) kernel build inputs for
+TECNO Spark 20 Pro+ (KJ7 / MT6789).
 Check out this repository at `device/tecno/kj7-kernel` in the Android source
-tree, alongside `device/tecno/kj7`, using the matching `lineage-24.0` branch.
+tree, alongside `device/tecno/kj7` (`Shinkai-6.12`), using the matching
+`lineage-24.0-6.12` branch.
 
 ```text
 kj7-kernel/
@@ -20,27 +22,24 @@ kj7-kernel/
     └── dtbo.img
 ```
 
-`kernel` is the gzip-compressed kernel payload. `kernel-headers.tar.gz`
-contains the prebuilt headers used by the device configuration.
+`kernel` is the gzip-compressed `6.12.121-RoryKernel-8bea6a5e` kernel payload
+built from `RapStuff/android_kernel_tecno_mt6789` (`lineage-24.0-6.12`).
+`kernel-headers.tar.gz` contains the matching prebuilt headers.
 
-`dtb/mt6789-kj7.dtb` is the DTB image consumed through
-`BOARD_PREBUILT_DTBIMAGE_DIR`. It retains the Android DT table containing
-the KJ7 FDT. There is one build copy of this image.
+`dtb/mt6789-kj7.dtb` is the 6.12 DTB image consumed through
+`BOARD_PREBUILT_DTBIMAGE_DIR`.
 
-The root `dtbo.img` is the existing DTBO build payload without the OEM AVB
-footer. Android adds the configured signing metadata when building the
-partition image. The full OEM partition image is kept in `stock/dtbo.img`
-for reference and is not selected by `BoardConfig.mk`.
+The root `dtbo.img` is the patched KJ7 6.12 DTBO build payload (including
+`richtek,rt1711h` TCPC binding on `i2c6@4e` and fixed DT table `total_size`)
+without an OEM AVB footer. `stock/dtbo.img` is kept only as an unchanged
+original OEM hardware reference dump and is not used by `BoardConfig.mk`.
 
-`modules.mk` packages the modules from `modules/vendor_ramdisk` and
-`modules/vendor_dlkm`, using their `modules.load` files. The ramdisk also
-contains `modules.load.recovery`. Modules present in both directories serve
-separate load contexts and remain in both locations.
+`modules.mk` packages the 6.12.121 modules from `modules/vendor_ramdisk`
+(193 modules, including `charger_class`, `sc8950`, `mt6358_battery`,
+`mtk_battery_manager`, and signed `zram`/`zsmalloc`) and `modules/vendor_dlkm`
+(99 modules), using their `modules.load` / `modules.load.recovery` files.
 
-The device tree defines `KJ7_KERNEL_PATH` before including `modules.mk`.
-When source-built board modules are enabled by the surrounding Android
-build, the existing rules substitute those outputs for their prebuilts.
-Their source lives separately at `kernel/tecno/kj7-modules`.
-
-This layout change preserves the kernel, headers, DTB/DTBO payloads, module
-binaries and load lists. It does not change the kernel version.
+The four KJ7 board modules (`nt37703a_fhdp_dsi_vdo_dsc_tm_tm_120hz_kj7.ko`,
+`rm69220_fhdp_dsi_vdo_dsc_csot_csot_120hz_kj7.ko`, `gt9916_common.ko`, and
+`st21nfc.ko`) are built from `RapStuff/device_tecno_kj7-kernel-modules-6.12`
+(`lineage-24.0-6.12`).
