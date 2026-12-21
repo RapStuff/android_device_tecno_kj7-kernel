@@ -17,9 +17,6 @@ kj7-kernel/
 ├── modules/
 │   ├── vendor_ramdisk/
 │   └── vendor_dlkm/
-└── stock/
-    ├── README.md
-    └── dtbo.img
 ```
 
 `kernel` is the gzip-compressed `6.12.121-RoryKernel-8bea6a5e` kernel payload
@@ -31,8 +28,7 @@ built from `RapStuff/android_kernel_tecno_mt6789` (`lineage-24.0-6.12`).
 
 The root `dtbo.img` is the patched KJ7 6.12 DTBO build payload (including
 `richtek,rt1711h` TCPC binding on `i2c6@4e`, stock `mtk_gauge` battery profiles, and fixed DT table `total_size`)
-without an OEM AVB footer. `stock/dtbo.img` is kept only as an unchanged
-original OEM hardware reference dump and is not used by `BoardConfig.mk`.
+without an OEM AVB footer.
 
 `modules.mk` packages the 6.12.121 modules from `modules/vendor_ramdisk`
 (205 modules, including `charger_class`, `sc8950`, `mt6358_battery`,
