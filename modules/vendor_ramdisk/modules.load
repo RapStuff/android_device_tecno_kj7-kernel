@@ -92,6 +92,7 @@ usb_meta.ko
 pd_dbg_info.ko
 tcpc_class.ko
 tcpc_rt1711h.ko
+rt_pd_manager.ko
 mtk-pmic-wrap.ko
 mt635x-auxadc.ko
 mt6397.ko
