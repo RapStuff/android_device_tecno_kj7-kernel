@@ -66,3 +66,6 @@ focaltech_ft3683g.ko
 flashlight.ko
 flashlights-aw36515.ko
 imgsensor_isp6s.ko
+mtk_u_ether.ko
+mtk_usb_f_rndis.ko
+widevine_driver.ko
