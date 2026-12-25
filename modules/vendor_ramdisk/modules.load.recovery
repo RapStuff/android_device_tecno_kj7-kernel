@@ -151,8 +151,8 @@ mtk_battery_manager.ko
 adapter_class.ko
 mtk_chg_type_det.ko
 mtk_charger_algorithm_class.ko
-mtk_charger_framework.ko
 mtk_pd_adapter.ko
+mtk_charger_framework.ko
 mtk_pd_charging.ko
 extcon-mtk-usb.ko
 tcpci_late_sync.ko
