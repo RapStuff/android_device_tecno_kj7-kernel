@@ -14,7 +14,8 @@ KJ7_LATE_SRCMOD_NAMES := \
 	st21nfc.ko \
 	gt9916_common.ko \
 	focaltech_ft3683g.ko \
-	flashlights-aw36515.ko
+	flashlights-aw36515.ko \
+	elliptic-ultrasound.ko
 
 ifeq ($(KJ7_BUILD_EXT_MODULES_FROM_SOURCE),true)
 KJ7_SRCMOD_OUT := $(PRODUCT_OUT)/obj/KJ7_EXT_MODULES

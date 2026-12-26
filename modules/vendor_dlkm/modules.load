@@ -17,6 +17,7 @@ snd-soc-mt6789-afe.ko
 mt6358-accdet.ko
 snd-soc-mt6366.ko
 mt6789-mt6366.ko
+elliptic-ultrasound.ko
 mtk-vow.ko
 mtk-scp-vow.ko
 ccci_fsm_scp.ko
