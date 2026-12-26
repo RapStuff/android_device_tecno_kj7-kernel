@@ -44,9 +44,9 @@ The KJ7 board and MediaTek 6.12 out-of-tree kernel modules (including
 `nt37703a_fhdp_dsi_vdo_dsc_tm_tm_120hz_kj7.ko`,
 `rm69220_fhdp_dsi_vdo_dsc_csot_csot_120hz_kj7.ko`, `gt9916_common.ko`,
 `focaltech_ft3683g.ko`, `st21nfc.ko`, `flashlights-aw36515.ko`,
-`kernel_device_modules-6.12/`, and `vendor/mediatek/kernel_modules/`) are kept
-in `RapStuff/device_tecno_kj7-kernel-modules-6.12` (`lineage-24.0-6.12`), so
-`RapStuff/android_kernel_tecno_mt6789` (`lineage-24.0-6.12`) stays a pure GKI
+`elliptic-ultrasound.ko`, and `vendor/mediatek/kernel_modules/`) are kept at the
+root of `RapStuff/device_tecno_kj7-kernel-modules-6.12` (`lineage-24.0-6.12`),
+so `RapStuff/android_kernel_tecno_mt6789` (`lineage-24.0-6.12`) stays a pure GKI
 6.12 kernel tree.
 
 ## Licensing
