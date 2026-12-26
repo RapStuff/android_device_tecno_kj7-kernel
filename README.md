@@ -1,6 +1,6 @@
 # TECNO KJ7 kernel prebuilts (`lineage-24.0-6.12`)
 
-Linux `6.12.121-RoryKernel-dd887029` (`android16-6.12` LTS) kernel build inputs for
+Linux `6.12.121-android16-7-4k` (`android16-6.12` LTS, `KMI_GENERATION=7`) kernel build inputs for
 TECNO Spark 20 Pro+ (KJ7 / MT6789).
 Check out this repository at `device/tecno/kj7-kernel` in the Android source
 tree, alongside `device/tecno/kj7` (`Shinkai-6.12`), using the matching
@@ -22,9 +22,10 @@ kj7-kernel/
     └── vendor_dlkm/
 ```
 
-`kernel` is the gzip-compressed `6.12.121-RoryKernel-dd887029` kernel payload
+`kernel` is the gzip-compressed `6.12.121-android16-7-4k` kernel payload
 built from `RapStuff/android_kernel_tecno_mt6789` (`lineage-24.0-6.12`) with
-AOSP Clang 20.0.0 (`r547379`).
+AOSP Clang 19.0.1 (`r536225`), strictly compliant with the official GKI 6.12
+`KMI_GENERATION=7` ABI (`0` CRC mismatches across all 299 shipped modules).
 `kernel-headers.tar.gz` contains the matching prebuilt UAPI headers.
 
 `dtb/mt6789-kj7.dtb` is the 6.12 DTB image consumed through
