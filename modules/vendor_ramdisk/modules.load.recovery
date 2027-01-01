@@ -195,11 +195,8 @@ btif_drv.ko
 mtk_low_battery_throttling.ko
 connadp.ko
 mddp.ko
-rfkill.ko
 cfg80211.ko
 wmt_drv.ko
-libarc4.ko
-mac80211.ko
 connfem.ko
 reboot-mode.ko
 syscon-reboot-mode.ko
